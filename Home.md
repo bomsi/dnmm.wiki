@@ -8,7 +8,9 @@ Welcome to the dnmm wiki!
     * discuss project structure
 
 * game idea (spaceship, dungeon, maze)
-* process pipeline
+* process pipeline 
+ * write things in a unit testable way
+ * every merge is a request subject to code review, no unit tests == rejected
 * goals (platforms, features)
 * features
  * machine learning AI enemies 
