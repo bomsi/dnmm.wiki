@@ -27,4 +27,5 @@ Welcome to the dnmm wiki!
 # Resources #
 
 [Visual Studio 2017 Community](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
+
 [Vulkan Tutorial](https://vulkan-tutorial.com)
