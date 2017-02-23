@@ -15,7 +15,7 @@ Welcome to the dnmm wiki!
  * portable (Windows first)
    * rule of thumb, write everything as .NET Standard libraries unless it is a library that needs to do platform specific calls or is an application project, then cross target .NET Framework and .NET Core
  * get to 1.0 and done, no more features after
- * have post mortum after 1.0
+ * have post mortem after 1.0
 * features
  * audio (OpenAL)
  * machine learning AI enemies 
@@ -24,6 +24,12 @@ Welcome to the dnmm wiki!
 * particular tasks
   * everyone implements [Sample: Drawing a triangle](https://vulkan-tutorial.com/Drawing_a_triangle) in C#
   * everyone works on their branch in a subdirectory (for the initial Hello World)
+
+# Guidelines #
+
+* commit does not break build
+* functionality is covered by unit tests
+* use tabs instead of spaces for indentation
 
 # Resources #
 
