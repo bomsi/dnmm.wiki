@@ -23,6 +23,7 @@ Welcome to the dnmm wiki!
     * use implementation details in a meaningful way as gameplay elements
 * particular tasks
   * everyone implements [Sample: Drawing a triangle](https://vulkan-tutorial.com/Drawing_a_triangle) in C#
+  * everyone works on their branch in a subdirectory (for the initial Hello World)
 
 # Resources #
 
