@@ -13,6 +13,7 @@ Welcome to the dnmm wiki!
  * every merge is a request subject to code review, no unit tests == rejected
 * goals 
  * portable (Windows first)
+   * rule of thumb, write everything as .NET Standard libraries unless it is a library that needs to do platform specific calls or is an application project, then cross target .NET Framework and .NET Core
  * get to 1.0 and done, no more features after
  * have post mortum after 1.0
 * features
