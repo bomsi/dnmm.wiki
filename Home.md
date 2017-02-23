@@ -1,4 +1,4 @@
-Welcome to the dnmm wiki! dsfgdsf
+Welcome to the dnmm wiki!
 
 * Roadmap 
  * minimal Vulkan hello world
