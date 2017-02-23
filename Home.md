@@ -22,3 +22,9 @@ Welcome to the dnmm wiki!
    * discuss this in detail
     * use implementation details in a meaningful way as gameplay elements
 * particular tasks
+  * everyone implements [Sample: Drawing a triangle](https://vulkan-tutorial.com/Drawing_a_triangle) in C#
+
+# Resources #
+
+[Visual Studio 2017 Community](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
+[Vulkan Tutorial](https://vulkan-tutorial.com)
