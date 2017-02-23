@@ -10,8 +10,8 @@ Welcome to the dnmm wiki!
 * game idea (spaceship, dungeon, maze)
 * process pipeline
 * goals (platforms, features)
- * features
-  * machine learning AI enemies 
-    * discuss this in detail
+* features
+ * machine learning AI enemies 
+   * discuss this in detail
     * use implementation details in a meaningful way as gameplay elements
 * particular tasks
