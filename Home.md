@@ -1,7 +1,7 @@
 Welcome to the dnmm wiki!
 
 * Roadmap 
- * minimal vulcan hello world
+ * minimal Vulkan hello world
     * research c# wrappers
     * write with .net standard subset
     * cross target for platform specific code
