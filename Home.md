@@ -27,8 +27,8 @@ Welcome to the dnmm wiki!
 
 # Guidelines #
 
-* commit does not break build
-* functionality is covered by unit tests
+* commit does not break build (AppVeyor CI)
+* functionality is covered by unit tests (NUnit)
 * use tabs instead of spaces for indentation
 
 # Resources #
