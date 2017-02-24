@@ -36,3 +36,5 @@ Welcome to the dnmm wiki!
 [Visual Studio 2017 Community](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
 
 [Vulkan Tutorial](https://vulkan-tutorial.com)
+
+[Vulkan Resources Page](https://github.com/KhronosGroup/Khronosdotorg/blob/master/api/vulkan/resources.md)
