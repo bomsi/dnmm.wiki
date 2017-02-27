@@ -38,3 +38,5 @@ Welcome to the dnmm wiki!
 [Vulkan Tutorial](https://vulkan-tutorial.com)
 
 [Vulkan Resources Page](https://github.com/KhronosGroup/Khronosdotorg/blob/master/api/vulkan/resources.md)
+
+[Vulkan Wikipedia page](https://en.wikipedia.org/wiki/Vulkan_(API))
